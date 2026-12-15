@@ -136,7 +136,7 @@ await get_user.reset(user_id=42)
 ```
 
 📖 **[Full Tutorial →](https://py-cachify.readthedocs.io/latest/tutorial/)**  
-📖 **[API Reference →](https://py-cachify.readthedocs.io/latest/reference/init.md)**
+📖 **[API Reference →](https://py-cachify.readthedocs.io/latest/reference/init/)**
 
 ---
 
@@ -309,7 +309,7 @@ async def get_user(user_id: int):
 await get_user.reset(user_id=42)
 ```
 
-[Multi-layer tutorial →](https://py-cachify.readthedocs.io/latest/tutorial/cached-decorator/reset-attribute.md)
+[Multi-layer tutorial →](https://py-cachify.readthedocs.io/latest/tutorial/cached-decorator/reset-attribute/)
 
 ### Instance-Based Usage
 
@@ -362,7 +362,7 @@ init_cachify()
 
 Implement `SyncClient` or `AsyncClient` protocols for Memcached, database-backed, or file-based caching.
 
-[Custom client guide →](https://py-cachify.readthedocs.io/latest/reference/init.md#custom-clients)
+[Custom client guide →](https://py-cachify.readthedocs.io/latest/reference/init/#custom-clients)
 
 ---
 
@@ -377,7 +377,7 @@ Implement `SyncClient` or `AsyncClient` protocols for Memcached, database-backed
 | `pool(key, max_size, slot_exp)` | Resource pool context manager *(v3.1.0)* | `max_size`: max concurrent, `slot_exp`: slot TTL |
 | `@pooled(key, max_size, on_full, raise_on_full)` | Pool as decorator *(v3.1.0)* | `on_full`: callback when full |
 
-[Full API reference →](https://py-cachify.readthedocs.io/latest/reference/init.md)
+[Full API reference →](https://py-cachify.readthedocs.io/latest/reference/init/)
 
 ---
 
