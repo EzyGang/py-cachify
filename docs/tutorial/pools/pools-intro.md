@@ -1,6 +1,8 @@
-# Introduction to Pools
+# Introduction to Pools: a distributed semaphore for limiting concurrent executions
 
-A pool is a mechanism for limiting concurrent access to a resource. Unlike a lock which allows only one execution at a time, a pool allows up to N simultaneous executions. Think of it as a parking lot with a fixed number of spaces: when all spaces are occupied, new cars must wait or go elsewhere.
+A pool limits how many executions can run at the same time. It works like a semaphore, and with Redis as the backend it works as a distributed semaphore: up to `max_size` workers, in any number of processes, can be inside the pool at once. Unlike a lock, which allows only one execution at a time, a pool allows up to N. Think of it as a parking lot with a fixed number of spaces: when all spaces are occupied, new cars must wait or go elsewhere.
+
+The slots live in the cache backend you pass to `init_cachify()`. With Redis, the limit holds across processes and hosts. With the default in-memory cache it holds only inside one process, so several worker processes each get their own N slots.
 
 ## Use Cases
 
