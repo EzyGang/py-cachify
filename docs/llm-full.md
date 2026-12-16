@@ -26,13 +26,13 @@ while keeping each source file as the single source of truth.
 
 {% include-markdown "tutorial/index.md" %}
 
-### Initial Setup
+## Initial Setup
 
 {% include-markdown "tutorial/initial-setup/install.md" %}
 
 {% include-markdown "tutorial/initial-setup/initialization.md" %}
 
-### Cached Decorator
+## Cached Decorator
 
 {% include-markdown "tutorial/cached-decorator/first-steps.md" %}
 
@@ -42,7 +42,7 @@ while keeping each source file as the single source of truth.
 
 {% include-markdown "tutorial/cached-decorator/reset-attribute.md" %}
 
-### Locks
+## Locks
 
 {% include-markdown "tutorial/locks/locks-intro.md" %}
 
@@ -54,7 +54,7 @@ while keeping each source file as the single source of truth.
 
 {% include-markdown "tutorial/locks/lock-as-decorator.md" %}
 
-### Once Decorator
+## Once Decorator
 
 {% include-markdown "tutorial/once-decorator/index.md" %}
 
