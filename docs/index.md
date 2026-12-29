@@ -36,7 +36,7 @@
 
 Out of the box, it supports **in-memory**, **Redis**, and **DragonflyDB** backends. You can also integrate **any custom backend** by implementing the `SyncClient` or `AsyncClient` protocols.
 
-**Source Code**: <a href="https://github.com/EzyGang/py-cachify" target="_blank">https://github.com/EzyGang/py-cachify</a>
+**Source Code**: <a href="https://github.com/EzyGang/py-cachify" target="_blank">py-cachify on GitHub</a>
 
 ---
 
