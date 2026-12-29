@@ -188,7 +188,7 @@ def get_obj(id: int) -> MyClass:
 
 ### Distributed Locks
 
-Prevent concurrent execution with distributed locks.
+A distributed lock for sync and async Python, as a context manager or a decorator, for a FastAPI handler, an asyncio task or a Celery worker. With Redis or DragonflyDB as the backend it works across processes and servers, and the default in-memory backend covers one process. A lock expires after 30 seconds by default, so pass `exp` when the work can take longer.
 
 **Context manager:**
 ```python
@@ -225,7 +225,7 @@ await process_item.release(item_id='abc')
 
 ### Run Once
 
-Ensure a function runs only once at a time—useful for background tasks.
+Run a Celery, Taskiq or Dramatiq task only once at a time. While one call is running, `@once` returns `return_on_locked` (`None` by default) to a second call with the same key, or raises `CachifyLockError` if you set `raise_on_locked=True`. Use Redis or DragonflyDB so that separate workers see the same guard. The guard expires after 30 seconds by default, so set `default_lock_expiration` in `init_cachify` above your longest task.
 
 ```python
 from py_cachify import once
@@ -241,15 +241,13 @@ def generate_report():
     run_expensive_analysis()
 ```
 
-Perfect for Celery, Dramatiq, Taskiq, or any task queue to prevent duplicate processing.
-
 [Full @once reference →](https://py-cachify.readthedocs.io/latest/reference/once/)
 
 ---
 
 ### Resource Pools *(New in 3.1.0)*
 
-Limit concurrent execution to N at a time—ideal for API rate limits, connection pools, or worker throttling.
+A semaphore for sync and async Python: `pool` and `@pooled` let at most `max_size` executions run at the same time. With Redis or DragonflyDB it's a distributed semaphore, and the limit holds across processes and servers. Use it to cap calls to an API, open connections or busy workers. A slot expires after 600 seconds by default (`slot_exp`).
 
 **Context manager:**
 ```python
