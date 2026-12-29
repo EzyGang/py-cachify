@@ -1,7 +1,7 @@
-# Lock - Lock Methods in Py-Cachify
+# Check and Release a Lock in Python: is_locked, is_alocked, release, arelease
 
-Parameters are not the only things that lock in py-cachify has.
-There are also a couple of handy methods.
+A lock in py-cachify has four methods. `is_locked()` and `is_alocked()` tell you whether the lock is held right now, in sync and in async code. `release()` and `arelease()` free it before the block ends.
+The lock lives in the cache, so with Redis the answer is the same in another process or on another machine.
 
 ## ///is_locked()/// and ///is_alocked()///
 
