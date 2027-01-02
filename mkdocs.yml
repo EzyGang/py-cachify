@@ -121,7 +121,7 @@ nav:
           - tutorial/cached-decorator/first-steps.md
           - tutorial/cached-decorator/dynamic-cache-keys.md
           - tutorial/cached-decorator/specifying-ttl-and-encoder-decoder.md
-          - Cached - Manually resetting cache with ///reset()/// method: tutorial/cached-decorator/reset-attribute.md
+          - Invalidate one cache entry with ///reset()///: tutorial/cached-decorator/reset-attribute.md
       - Lock (///lock()/// context manager and decorator):
           - tutorial/locks/locks-intro.md
           - tutorial/locks/simple-locks.md
