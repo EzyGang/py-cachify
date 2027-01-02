@@ -1,4 +1,8 @@
-# Cached - Manually resetting cache with ///reset()/// method
+# Invalidate one cache entry with ///reset()///
+
+Cache a Python function result in Redis with a key built from its arguments, then invalidate one entry by hand with `reset()`.
+
+Call `reset()` on the `@cached` function with the arguments whose result you want gone. py-cachify fills your `key` template with them and deletes that entry, so the next call runs the function again. Await it on an async function and call it directly on a sync one. The cache is in memory by default, and in Redis or DragonflyDB once you pass their client to `init_cachify`.
 
 ## How to
 
